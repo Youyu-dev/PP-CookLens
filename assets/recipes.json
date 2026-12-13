@@ -1,0 +1,4720 @@
+{
+  "id": "xingbu-valley-cooking-dataset",
+  "page_updated": "2026-12-12",
+  "fixed_recipe_count": 153,
+  "fixed_recipes": [
+    {
+      "id": "recipe-001",
+      "name": "乡蔬小麦面",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 40,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-001-ingredient-01",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-001-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-002",
+      "name": "乡野粥",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 40,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-002-ingredient-01",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-002-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-003",
+      "name": "和煦花果茶",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 30,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-003-ingredient-01",
+          "name": "水果/鲜花",
+          "style": "",
+          "icon": [
+            "fruits.png",
+            "flowers.png"
+          ]
+        },
+        {
+          "id": "recipe-003-ingredient-02",
+          "name": "鲜花",
+          "style": "",
+          "icon": "flowers.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-004",
+      "name": "四时蔬果汤",
+      "category": "汤羹",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 50,
+      "effect": "快速翻土 一阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-004-ingredient-01",
+          "name": "水果",
+          "style": "紫色",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-004-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-005",
+      "name": "天然沙拉",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 35,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-005-ingredient-01",
+          "name": "水果/鲜花",
+          "style": "",
+          "icon": [
+            "fruits.png",
+            "flowers.png"
+          ]
+        },
+        {
+          "id": "recipe-005-ingredient-02",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-006",
+      "name": "家常什锦烧烤",
+      "category": "烧烤",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 30,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-006-ingredient-01",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        },
+        {
+          "id": "recipe-006-ingredient-02",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recipe-007",
+      "name": "家常什锦砂锅",
+      "category": "炖菜",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 30,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-007-ingredient-01",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        },
+        {
+          "id": "recipe-007-ingredient-02",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recipe-008",
+      "name": "家常什锦饮",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "榨汁机",
+      "stamina": 30,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-008-ingredient-01",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        },
+        {
+          "id": "recipe-008-ingredient-02",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recipe-009",
+      "name": "恬恬米果酿",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "榨汁机",
+      "stamina": 35,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-009-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-009-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-010",
+      "name": "拾贝粥",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 45,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-010-ingredient-01",
+          "name": "贝类",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-010-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-011",
+      "name": "时鱼汤",
+      "category": "汤羹",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 40,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-011-ingredient-01",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-011-ingredient-02",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-012",
+      "name": "暖暖阳汤面",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 40,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-012-ingredient-01",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-012-ingredient-02",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-013",
+      "name": "果酥烤鱼",
+      "category": "烧烤",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 70,
+      "effect": "钓鱼之力 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-013-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-013-ingredient-02",
+          "name": "鱼",
+          "style": "紫色",
+          "icon": "aquatic_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-014",
+      "name": "果香鱼壶",
+      "category": "炖菜",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 70,
+      "effect": "钓鱼之力 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-014-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-014-ingredient-02",
+          "name": "鱼",
+          "style": "紫色",
+          "icon": "aquatic_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-015",
+      "name": "梦幻什锦烧烤",
+      "category": "烧烤",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 110,
+      "effect": "快速翻土 二阶 × 70秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-015-ingredient-01",
+          "name": "素菜/荤菜",
+          "style": "金色",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        },
+        {
+          "id": "recipe-015-ingredient-02",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recipe-016",
+      "name": "梦幻什锦砂锅",
+      "category": "炖菜",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 110,
+      "effect": "轻盈潜行 二阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-016-ingredient-01",
+          "name": "素菜/荤菜",
+          "style": "金色",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        },
+        {
+          "id": "recipe-016-ingredient-02",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recipe-017",
+      "name": "梦幻什锦饮",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "榨汁机",
+      "stamina": 110,
+      "effect": "大力播洒 二阶 × 8次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-017-ingredient-01",
+          "name": "素菜/荤菜",
+          "style": "金色",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        },
+        {
+          "id": "recipe-017-ingredient-02",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recipe-018",
+      "name": "汤汁番茄鱼",
+      "category": "炒菜",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 45,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-018-ingredient-01",
+          "name": "番茄",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-018-ingredient-02",
+          "name": "淡水鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-019",
+      "name": "沁凉水果面",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 60,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-019-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-019-ingredient-02",
+          "name": "小麦",
+          "style": "紫色",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-020",
+      "name": "海烩焗饭",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 70,
+      "effect": "轻盈潜行 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-020-ingredient-01",
+          "name": "海鲜",
+          "style": "紫色",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-020-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-021",
+      "name": "海胆龙虾汤",
+      "category": "汤羹",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 40,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-021-ingredient-01",
+          "name": "海胆",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-021-ingredient-02",
+          "name": "龙虾",
+          "style": "",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-022",
+      "name": "海鲜大铺面",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 70,
+      "effect": "轻盈潜行 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-022-ingredient-01",
+          "name": "海鲜",
+          "style": "紫色",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-022-ingredient-02",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-023",
+      "name": "海鲜粥",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 45,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-023-ingredient-01",
+          "name": "海鲜",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-023-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-024",
+      "name": "炒蟹贝",
+      "category": "炒菜",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 45,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-024-ingredient-01",
+          "name": "蟹",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-024-ingredient-02",
+          "name": "贝类",
+          "style": "",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-025",
+      "name": "炒鲜蔬",
+      "category": "炒菜",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 40,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-025-ingredient-01",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-025-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-026",
+      "name": "炽汁多果烤串",
+      "category": "烧烤",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 30,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-026-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-026-ingredient-02",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-027",
+      "name": "烈火萝萝",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "榨汁机",
+      "stamina": 35,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-027-ingredient-01",
+          "name": "菠萝",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-027-ingredient-02",
+          "name": "胡萝卜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-028",
+      "name": "烤米布丁",
+      "category": "甜点",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 35,
+      "effect": "大力敲伐 一阶 × 6次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-028-ingredient-01",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-028-ingredient-02",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-029",
+      "name": "珍稀什锦烧烤",
+      "category": "烧烤",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 50,
+      "effect": "钓鱼之力 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-029-ingredient-01",
+          "name": "素菜/荤菜",
+          "style": "紫色",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        },
+        {
+          "id": "recipe-029-ingredient-02",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recipe-030",
+      "name": "珍稀什锦砂锅",
+      "category": "炖菜",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 50,
+      "effect": "钓鱼之力 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-030-ingredient-01",
+          "name": "素菜/荤菜",
+          "style": "紫色",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        },
+        {
+          "id": "recipe-030-ingredient-02",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recipe-031",
+      "name": "珍稀什锦饮",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "榨汁机",
+      "stamina": 50,
+      "effect": "大力敲伐 一阶 × 6次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-031-ingredient-01",
+          "name": "素菜/荤菜",
+          "style": "紫色",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        },
+        {
+          "id": "recipe-031-ingredient-02",
+          "name": "素菜/荤菜",
+          "style": "",
+          "icon": [
+            "vegetables.png",
+            "other.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recipe-032",
+      "name": "甘蔬米酪",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "榨汁机",
+      "stamina": 35,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-032-ingredient-01",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-032-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-033",
+      "name": "番茄烤薯饼",
+      "category": "炸物",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 35,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-033-ingredient-01",
+          "name": "土豆",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-033-ingredient-02",
+          "name": "番茄",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-034",
+      "name": "番茄龙虾汤",
+      "category": "汤羹",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 40,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-034-ingredient-01",
+          "name": "番茄",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-034-ingredient-02",
+          "name": "龙虾",
+          "style": "",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-035",
+      "name": "绚烂果汁",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "榨汁机",
+      "stamina": 30,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-035-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-035-ingredient-02",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-036",
+      "name": "绵绵麦奶",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "榨汁机",
+      "stamina": 50,
+      "effect": "快速翻土 一阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-036-ingredient-01",
+          "name": "谷物",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-036-ingredient-02",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-037",
+      "name": "肉饼蒸蛋",
+      "category": "汤羹",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 35,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-037-ingredient-01",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-037-ingredient-02",
+          "name": "蛋",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-038",
+      "name": "胡萝卜炖肉",
+      "category": "炖菜",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 50,
+      "effect": "大力敲伐 一阶 × 6次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-038-ingredient-01",
+          "name": "胡萝卜",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-038-ingredient-02",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-039",
+      "name": "花果罐罐奶",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "榨汁机",
+      "stamina": 35,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-039-ingredient-01",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-039-ingredient-02",
+          "name": "水果/鲜花",
+          "style": "",
+          "icon": [
+            "fruits.png",
+            "flowers.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recipe-040",
+      "name": "菌菇汤",
+      "category": "汤羹",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 30,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-040-ingredient-01",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-040-ingredient-02",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-041",
+      "name": "菌菇鲜鱼羹",
+      "category": "汤羹",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 40,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-041-ingredient-01",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-041-ingredient-02",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-042",
+      "name": "菠萝烩饭",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 60,
+      "effect": "快速翻土 一阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-042-ingredient-01",
+          "name": "菠萝",
+          "style": "紫色",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-042-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-043",
+      "name": "菠香煨鱼串",
+      "category": "烧烤",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 45,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-043-ingredient-01",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-043-ingredient-02",
+          "name": "菠萝",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-044",
+      "name": "蒸海鲜",
+      "category": "炖菜",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 45,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-044-ingredient-01",
+          "name": "海鲜",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-044-ingredient-02",
+          "name": "海鲜",
+          "style": "",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-045",
+      "name": "蔬山土豆泥",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 60,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-045-ingredient-01",
+          "name": "土豆",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-045-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-046",
+      "name": "蔬风烤鱼",
+      "category": "烧烤",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 45,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-046-ingredient-01",
+          "name": "淡水鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-046-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-047",
+      "name": "谷物粥",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 40,
+      "effect": "大力敲伐 一阶 × 6次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-047-ingredient-01",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-047-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-048",
+      "name": "青蔬果汁",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "榨汁机",
+      "stamina": 35,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-048-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-048-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-049",
+      "name": "靓仔鱼虾汤",
+      "category": "汤羹",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 40,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-049-ingredient-01",
+          "name": "海鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-049-ingredient-02",
+          "name": "虾",
+          "style": "",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-050",
+      "name": "馥郁瓜果茶",
+      "category": "饮品",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 30,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-050-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-050-ingredient-02",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-051",
+      "name": "鱼香焗饭",
+      "category": "主食",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 45,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-051-ingredient-01",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-051-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-052",
+      "name": "鲜果叻沙海鲜",
+      "category": "炒菜",
+      "difficulty": "简单",
+      "cookware": "煮锅",
+      "stamina": 45,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-052-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-052-ingredient-02",
+          "name": "海鲜",
+          "style": "",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-053",
+      "name": "麦烘蛋糕",
+      "category": "甜点",
+      "difficulty": "简单",
+      "cookware": "烤箱",
+      "stamina": 35,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-053-ingredient-01",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-053-ingredient-02",
+          "name": "蛋",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-054",
+      "name": "健康金玉沙拉",
+      "category": "主食",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-054-ingredient-01",
+          "name": "番茄",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-054-ingredient-02",
+          "name": "黄瓜",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-054-ingredient-03",
+          "name": "卷心菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-055",
+      "name": "刺锅海胆蒸蛋",
+      "category": "炒菜",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 70,
+      "effect": "轻盈潜行 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-055-ingredient-01",
+          "name": "海胆",
+          "style": "紫色",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-055-ingredient-02",
+          "name": "蟹",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-055-ingredient-03",
+          "name": "蛋",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-056",
+      "name": "塔法果一杯",
+      "category": "饮品",
+      "difficulty": "招牌",
+      "cookware": "榨汁机",
+      "stamina": 40,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-056-ingredient-01",
+          "name": "仙人掌果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-056-ingredient-02",
+          "name": "牛油果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-056-ingredient-03",
+          "name": "芒果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-057",
+      "name": "多彩萃蔬汁",
+      "category": "饮品",
+      "difficulty": "招牌",
+      "cookware": "榨汁机",
+      "stamina": 50,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-057-ingredient-01",
+          "name": "红色水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-057-ingredient-02",
+          "name": "绿色蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-057-ingredient-03",
+          "name": "黄色水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-058",
+      "name": "恰卡贝羹",
+      "category": "汤羹",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "快速翻土 一阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-058-ingredient-01",
+          "name": "辣椒",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-058-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-058-ingredient-03",
+          "name": "贝类",
+          "style": "紫色",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-059",
+      "name": "握鱼大手卷",
+      "category": "主食",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 90,
+      "effect": "快速翻土 二阶 × 70秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-059-ingredient-01",
+          "name": "海鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-059-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-059-ingredient-03",
+          "name": "稻米",
+          "style": "紫色",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-060",
+      "name": "无限卷心暖汤锅",
+      "category": "汤羹",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 60,
+      "effect": "快速翻土 一阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-060-ingredient-01",
+          "name": "卷心菜",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-060-ingredient-02",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-060-ingredient-03",
+          "name": "大蒜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-061",
+      "name": "晶彩蒸鱼饭",
+      "category": "主食",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 90,
+      "effect": "钓鱼之力 二阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-061-ingredient-01",
+          "name": "淡水鱼",
+          "style": "紫色",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-061-ingredient-02",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-061-ingredient-03",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-062",
+      "name": "果味爆米花",
+      "category": "甜点",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 50,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-062-ingredient-01",
+          "name": "玉米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-062-ingredient-02",
+          "name": "红色水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-062-ingredient-03",
+          "name": "黄色水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-063",
+      "name": "果蔬沙拉",
+      "category": "主食",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 60,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-063-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-063-ingredient-02",
+          "name": "黄瓜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-063-ingredient-03",
+          "name": "胡萝卜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-064",
+      "name": "梦幻三仙过海鱼",
+      "category": "炸物",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 130,
+      "effect": "钓鱼之力 三阶 × 60秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-064-ingredient-01",
+          "name": "海鱼",
+          "style": "金色",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-064-ingredient-02",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-064-ingredient-03",
+          "name": "番茄",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-065",
+      "name": "梦幻奇迹蒜龙虾",
+      "category": "烧烤",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 140,
+      "effect": "轻盈潜行 三阶 × 60秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-065-ingredient-01",
+          "name": "龙虾",
+          "style": "金色",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-065-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-065-ingredient-03",
+          "name": "大蒜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-066",
+      "name": "梦幻锦绣香蔬宴",
+      "category": "炒菜",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 140,
+      "effect": "快速翻土 二阶 × 70秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-066-ingredient-01",
+          "name": "竹笋",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-066-ingredient-02",
+          "name": "蔬菜",
+          "style": "金色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-066-ingredient-03",
+          "name": "鲜花",
+          "style": "",
+          "icon": "flowers.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-067",
+      "name": "海岸风情烤串",
+      "category": "烧烤",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 70,
+      "effect": "轻盈潜行 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-067-ingredient-01",
+          "name": "海鲜",
+          "style": "紫色",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-067-ingredient-02",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-067-ingredient-03",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-068",
+      "name": "满满大烩菜",
+      "category": "炒菜",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 70,
+      "effect": "快速翻土 一阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-068-ingredient-01",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-068-ingredient-02",
+          "name": "玉米",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-068-ingredient-03",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-069",
+      "name": "漫香果麦奶",
+      "category": "饮品",
+      "difficulty": "招牌",
+      "cookware": "榨汁机",
+      "stamina": 60,
+      "effect": "快乐传递 一阶",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-069-ingredient-01",
+          "name": "水果",
+          "style": "紫色",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-069-ingredient-02",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-069-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-070",
+      "name": "火龙果芒酪酪",
+      "category": "饮品",
+      "difficulty": "招牌",
+      "cookware": "榨汁机",
+      "stamina": 60,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-070-ingredient-01",
+          "name": "火龙果",
+          "style": "紫色",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-070-ingredient-02",
+          "name": "芒果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-070-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-071",
+      "name": "炙鱼烤虾贝",
+      "category": "烧烤",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 80,
+      "effect": "钓鱼之力 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-071-ingredient-01",
+          "name": "海鱼",
+          "style": "紫色",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-071-ingredient-02",
+          "name": "虾",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-071-ingredient-03",
+          "name": "贝类",
+          "style": "",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-072",
+      "name": "珍蔬麦饮",
+      "category": "饮品",
+      "difficulty": "招牌",
+      "cookware": "榨汁机",
+      "stamina": 70,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-072-ingredient-01",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-072-ingredient-02",
+          "name": "蔬菜",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-072-ingredient-03",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-073",
+      "name": "珍蟹腌笃鲜",
+      "category": "汤羹",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "大力敲伐 一阶 × 6次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-073-ingredient-01",
+          "name": "蟹",
+          "style": "紫色",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-073-ingredient-02",
+          "name": "竹笋",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-073-ingredient-03",
+          "name": "竹笋",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-074",
+      "name": "甜瓜珍色花茶",
+      "category": "饮品",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 70,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-074-ingredient-01",
+          "name": "甜瓜",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-074-ingredient-02",
+          "name": "鲜花",
+          "style": "紫色",
+          "icon": "flowers.png"
+        },
+        {
+          "id": "recipe-074-ingredient-03",
+          "name": "甜瓜",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-075",
+      "name": "田园蔬荟披萨",
+      "category": "主食",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 60,
+      "effect": "快速翻土 一阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-075-ingredient-01",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-075-ingredient-02",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-075-ingredient-03",
+          "name": "黄瓜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-076",
+      "name": "番笋红宋汤",
+      "category": "炖菜",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 70,
+      "effect": "快速翻土 一阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-076-ingredient-01",
+          "name": "番茄",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-076-ingredient-02",
+          "name": "竹笋",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-076-ingredient-03",
+          "name": "土豆",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-077",
+      "name": "番茄炸鱼披萨",
+      "category": "主食",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 60,
+      "effect": "钓鱼之力 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-077-ingredient-01",
+          "name": "番茄",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-077-ingredient-02",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-077-ingredient-03",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-078",
+      "name": "禾夏果一杯",
+      "category": "饮品",
+      "difficulty": "招牌",
+      "cookware": "榨汁机",
+      "stamina": 40,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-078-ingredient-01",
+          "name": "苹果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-078-ingredient-02",
+          "name": "李子",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-078-ingredient-03",
+          "name": "甜瓜",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-079",
+      "name": "禾夏果米酿",
+      "category": "饮品",
+      "difficulty": "招牌",
+      "cookware": "榨汁机",
+      "stamina": 50,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-079-ingredient-01",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-079-ingredient-02",
+          "name": "苹果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-079-ingredient-03",
+          "name": "李子",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-080",
+      "name": "禾夏米麦奶",
+      "category": "饮品",
+      "difficulty": "招牌",
+      "cookware": "榨汁机",
+      "stamina": 45,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-080-ingredient-01",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-080-ingredient-02",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-080-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-081",
+      "name": "美味海风披萨",
+      "category": "主食",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 110,
+      "effect": "快速翻土 二阶 × 70秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-081-ingredient-01",
+          "name": "海鲜",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-081-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-081-ingredient-03",
+          "name": "小麦",
+          "style": "紫色",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-082",
+      "name": "花香蜜瓜派",
+      "category": "甜点",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 70,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-082-ingredient-01",
+          "name": "甜瓜",
+          "style": "紫色",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-082-ingredient-02",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-082-ingredient-03",
+          "name": "鲜花",
+          "style": "",
+          "icon": "flowers.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-083",
+      "name": "茄茄擂辣饭",
+      "category": "主食",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 70,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-083-ingredient-01",
+          "name": "茄子",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-083-ingredient-02",
+          "name": "辣椒",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-083-ingredient-03",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-084",
+      "name": "草莓奶蛋糕",
+      "category": "甜点",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 50,
+      "effect": "快乐传递 一阶",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-084-ingredient-01",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-084-ingredient-02",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-084-ingredient-03",
+          "name": "草莓",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-085",
+      "name": "莎莎酱辣卷饼",
+      "category": "主食",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 70,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-085-ingredient-01",
+          "name": "辣椒",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-085-ingredient-02",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-085-ingredient-03",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-086",
+      "name": "莓果拌拌碗",
+      "category": "甜点",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 50,
+      "effect": "快乐传递 一阶",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-086-ingredient-01",
+          "name": "火龙果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-086-ingredient-02",
+          "name": "蓝莓",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-086-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-087",
+      "name": "莓莓花乳",
+      "category": "饮品",
+      "difficulty": "招牌",
+      "cookware": "榨汁机",
+      "stamina": 60,
+      "effect": "快乐传递 一阶",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-087-ingredient-01",
+          "name": "草莓",
+          "style": "紫色",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-087-ingredient-02",
+          "name": "鲜花",
+          "style": "",
+          "icon": "flowers.png"
+        },
+        {
+          "id": "recipe-087-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-088",
+      "name": "蒜香流心奶面包",
+      "category": "甜点",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 50,
+      "effect": "快速翻土 一阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-088-ingredient-01",
+          "name": "大蒜",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-088-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-088-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-089",
+      "name": "蓝莓厚乳松饼",
+      "category": "甜点",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 70,
+      "effect": "快速翻土 一阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-089-ingredient-01",
+          "name": "蓝莓",
+          "style": "紫色",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-089-ingredient-02",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-089-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-090",
+      "name": "蘑菇果蔬烤串",
+      "category": "烧烤",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 40,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-090-ingredient-01",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-090-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-090-ingredient-03",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-091",
+      "name": "裹裹虾炸鱼",
+      "category": "炸物",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "钓鱼之力 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-091-ingredient-01",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-091-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-091-ingredient-03",
+          "name": "虾",
+          "style": "紫色",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-092",
+      "name": "辣龙虾过海",
+      "category": "炖菜",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 90,
+      "effect": "轻盈潜行 二阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-092-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-092-ingredient-02",
+          "name": "辣椒",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-092-ingredient-03",
+          "name": "龙虾",
+          "style": "紫色",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-093",
+      "name": "酥脆茄盒",
+      "category": "炸物",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 45,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-093-ingredient-01",
+          "name": "茄子",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-093-ingredient-02",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-093-ingredient-03",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-094",
+      "name": "香米糕",
+      "category": "甜点",
+      "difficulty": "招牌",
+      "cookware": "烤箱",
+      "stamina": 50,
+      "effect": "快乐传递 一阶",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-094-ingredient-01",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-094-ingredient-02",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-094-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-095",
+      "name": "鱼蔬大拉面",
+      "category": "主食",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 90,
+      "effect": "快速翻土 二阶 × 70秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-095-ingredient-01",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-095-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-095-ingredient-03",
+          "name": "小麦",
+          "style": "紫色",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-096",
+      "name": "鲜笃鱼汤",
+      "category": "汤羹",
+      "difficulty": "招牌",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "钓鱼之力 一阶 × 25秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-096-ingredient-01",
+          "name": "竹笋",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-096-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-096-ingredient-03",
+          "name": "鱼",
+          "style": "紫色",
+          "icon": "aquatic_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-097",
+      "name": "三色果米糕",
+      "category": "甜点",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 100,
+      "effect": "大力播洒 二阶 × 8次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-097-ingredient-01",
+          "name": "稻米",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-097-ingredient-02",
+          "name": "绿色水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-097-ingredient-03",
+          "name": "红色水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-097-ingredient-04",
+          "name": "黄色水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-098",
+      "name": "三色蔬焗饭",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 110,
+      "effect": "大力播洒 二阶 × 8次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-098-ingredient-01",
+          "name": "谷物",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-098-ingredient-02",
+          "name": "绿色蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-098-ingredient-03",
+          "name": "红色蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-098-ingredient-04",
+          "name": "黄色蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-099",
+      "name": "外婆菜饭",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 110,
+      "effect": "快速翻土 二阶 × 70秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-099-ingredient-01",
+          "name": "胡萝卜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-099-ingredient-02",
+          "name": "番茄",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-099-ingredient-03",
+          "name": "卷心菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-099-ingredient-04",
+          "name": "谷物",
+          "style": "紫色",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-100",
+      "name": "多果流彩捞饭",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 110,
+      "effect": "快乐传递 二阶",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-100-ingredient-01",
+          "name": "黄色水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-100-ingredient-02",
+          "name": "绿色水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-100-ingredient-03",
+          "name": "红色水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-100-ingredient-04",
+          "name": "谷物",
+          "style": "紫色",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-101",
+      "name": "年糕蔬菇面",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "大力敲伐 一阶 × 6次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-101-ingredient-01",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-101-ingredient-02",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-101-ingredient-03",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-101-ingredient-04",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-102",
+      "name": "时蔬烧烤派对",
+      "category": "烧烤",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 100,
+      "effect": "快速翻土 二阶 × 70秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-102-ingredient-01",
+          "name": "土豆",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-102-ingredient-02",
+          "name": "番茄",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-102-ingredient-03",
+          "name": "胡萝卜",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-102-ingredient-04",
+          "name": "黄瓜",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-103",
+      "name": "树果一号派对",
+      "category": "饮品",
+      "difficulty": "宴客",
+      "cookware": "榨汁机",
+      "stamina": 60,
+      "effect": "",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-103-ingredient-01",
+          "name": "芒果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-103-ingredient-02",
+          "name": "李子",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-103-ingredient-03",
+          "name": "牛油果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-103-ingredient-04",
+          "name": "苹果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-104",
+      "name": "梦幻全家福塔可",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 180,
+      "effect": "轻盈潜行 三阶 × 60秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-104-ingredient-01",
+          "name": "虾",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-104-ingredient-02",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-104-ingredient-03",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-104-ingredient-04",
+          "name": "玉米",
+          "style": "金色",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-105",
+      "name": "梦幻冲击土豆派",
+      "category": "甜点",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 180,
+      "effect": "大力播洒 三阶 × 10次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-105-ingredient-01",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-105-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-105-ingredient-03",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-105-ingredient-04",
+          "name": "土豆",
+          "style": "金色",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-106",
+      "name": "梦幻卷心仙春卷",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 160,
+      "effect": "钓鱼之力 三阶 × 60秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-106-ingredient-01",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-106-ingredient-02",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-106-ingredient-03",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-106-ingredient-04",
+          "name": "卷心菜",
+          "style": "金色",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-107",
+      "name": "梦幻双色升鱼筵",
+      "category": "炖菜",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 140,
+      "effect": "钓鱼之力 三阶 × 60秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-107-ingredient-01",
+          "name": "淡水鱼",
+          "style": "金色",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-107-ingredient-02",
+          "name": "绿色蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-107-ingredient-03",
+          "name": "红色蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-108",
+      "name": "梦幻星莓漫游派",
+      "category": "甜点",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 170,
+      "effect": "大力敲伐 三阶 × 15次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-108-ingredient-01",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-108-ingredient-02",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-108-ingredient-03",
+          "name": "贝类",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-108-ingredient-04",
+          "name": "蓝莓",
+          "style": "金色",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-109",
+      "name": "梦幻水果烤虾拼盘",
+      "category": "烧烤",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 140,
+      "effect": "轻盈潜行 二阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-109-ingredient-01",
+          "name": "水果",
+          "style": "金色",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-109-ingredient-02",
+          "name": "虾",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-109-ingredient-03",
+          "name": "虾",
+          "style": "",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-110",
+      "name": "梦幻流心火蛋糕",
+      "category": "甜点",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 180,
+      "effect": "大力播洒 三阶 × 10次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-110-ingredient-01",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-110-ingredient-02",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-110-ingredient-03",
+          "name": "蛋",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-110-ingredient-04",
+          "name": "火龙果",
+          "style": "金色",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-111",
+      "name": "梦幻流心菠萝挞",
+      "category": "甜点",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 180,
+      "effect": "大力播洒 三阶 × 10次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-111-ingredient-01",
+          "name": "蛋",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-111-ingredient-02",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-111-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-111-ingredient-04",
+          "name": "菠萝",
+          "style": "金色",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-112",
+      "name": "梦幻海岸虾鱼筵",
+      "category": "炒菜",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 170,
+      "effect": "轻盈潜行 三阶 × 60秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-112-ingredient-01",
+          "name": "虾",
+          "style": "金色",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-112-ingredient-02",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-112-ingredient-03",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-112-ingredient-04",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-113",
+      "name": "梦幻海胆丛林筵",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 150,
+      "effect": "轻盈潜行 二阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-113-ingredient-01",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-113-ingredient-02",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-113-ingredient-03",
+          "name": "土豆",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-113-ingredient-04",
+          "name": "海胆",
+          "style": "金色",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-114",
+      "name": "梦幻海贝海鲜烩",
+      "category": "炖菜",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 170,
+      "effect": "轻盈潜行 三阶 × 60秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-114-ingredient-01",
+          "name": "龙虾",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-114-ingredient-02",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-114-ingredient-03",
+          "name": "蟹",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-114-ingredient-04",
+          "name": "贝类",
+          "style": "金色",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-115",
+      "name": "梦幻炝爆辣鲜饭",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 190,
+      "effect": "大力播洒 三阶 × 10次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-115-ingredient-01",
+          "name": "海鲜",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-115-ingredient-02",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-115-ingredient-03",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-115-ingredient-04",
+          "name": "辣椒",
+          "style": "金色",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-116",
+      "name": "梦幻甜瓜莓梦汁",
+      "category": "饮品",
+      "difficulty": "宴客",
+      "cookware": "榨汁机",
+      "stamina": 170,
+      "effect": "快速翻土 二阶 × 70秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-116-ingredient-01",
+          "name": "草莓",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-116-ingredient-02",
+          "name": "蓝莓",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-116-ingredient-03",
+          "name": "苹果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-116-ingredient-04",
+          "name": "甜瓜",
+          "style": "金色",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-117",
+      "name": "梦幻番茄汤汁面",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 190,
+      "effect": "快速翻土 三阶 × 100秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-117-ingredient-01",
+          "name": "大蒜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-117-ingredient-02",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-117-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-117-ingredient-04",
+          "name": "番茄",
+          "style": "金色",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-118",
+      "name": "梦幻百香溢满杯",
+      "category": "饮品",
+      "difficulty": "宴客",
+      "cookware": "榨汁机",
+      "stamina": 170,
+      "effect": "大力播洒 二阶 × 8次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-118-ingredient-01",
+          "name": "蓝莓",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-118-ingredient-02",
+          "name": "芒果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-118-ingredient-03",
+          "name": "甜瓜",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-118-ingredient-04",
+          "name": "百香果",
+          "style": "金色",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-119",
+      "name": "梦幻胡萝卜浓汤",
+      "category": "汤羹",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 170,
+      "effect": "快速翻土 三阶 × 100秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-119-ingredient-01",
+          "name": "土豆",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-119-ingredient-02",
+          "name": "番茄",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-119-ingredient-03",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-119-ingredient-04",
+          "name": "胡萝卜",
+          "style": "金色",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-120",
+      "name": "梦幻舒身沙拉",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 180,
+      "effect": "大力播洒 三阶 × 10次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-120-ingredient-01",
+          "name": "辣椒",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-120-ingredient-02",
+          "name": "虾",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-120-ingredient-03",
+          "name": "蛋",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-120-ingredient-04",
+          "name": "黄瓜",
+          "style": "金色",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-121",
+      "name": "梦幻茄鲞丸子宴",
+      "category": "炸物",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 170,
+      "effect": "大力敲伐 三阶 × 15次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-121-ingredient-01",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-121-ingredient-02",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-121-ingredient-03",
+          "name": "竹笋",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-121-ingredient-04",
+          "name": "茄子",
+          "style": "金色",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-122",
+      "name": "梦幻草莓奶蛋糕",
+      "category": "甜点",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 170,
+      "effect": "大力敲伐 三阶 × 15次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-122-ingredient-01",
+          "name": "蛋",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-122-ingredient-02",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-122-ingredient-03",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-122-ingredient-04",
+          "name": "草莓",
+          "style": "金色",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-123",
+      "name": "梦幻蒜蓉海鲜咖",
+      "category": "烧烤",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 170,
+      "effect": "轻盈潜行 三阶 × 60秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-123-ingredient-01",
+          "name": "龙虾",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-123-ingredient-02",
+          "name": "海鲜",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-123-ingredient-03",
+          "name": "蟹",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-123-ingredient-04",
+          "name": "大蒜",
+          "style": "金色",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-124",
+      "name": "梦幻蒜辣蟹肉煲",
+      "category": "炖菜",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 190,
+      "effect": "轻盈潜行 三阶 × 60秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-124-ingredient-01",
+          "name": "大蒜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-124-ingredient-02",
+          "name": "辣椒",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-124-ingredient-03",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-124-ingredient-04",
+          "name": "蟹",
+          "style": "金色",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-125",
+      "name": "梦幻金玉满堂饭",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 170,
+      "effect": "快速翻土 三阶 × 100秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-125-ingredient-01",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-125-ingredient-02",
+          "name": "蛋",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-125-ingredient-03",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-125-ingredient-04",
+          "name": "稻米",
+          "style": "金色",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-126",
+      "name": "梦幻鱼鲜寿司",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 180,
+      "effect": "钓鱼之力 三阶 × 60秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-126-ingredient-01",
+          "name": "鱼",
+          "style": "金色",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-126-ingredient-02",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-126-ingredient-03",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-126-ingredient-04",
+          "name": "蔬菜",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-127",
+      "name": "梦幻麦千层汉堡",
+      "category": "主食",
+      "difficulty": "宴客",
+      "cookware": "烤箱",
+      "stamina": 170,
+      "effect": "大力播洒 三阶 × 10次",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-127-ingredient-01",
+          "name": "卷心菜",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-127-ingredient-02",
+          "name": "蛋",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-127-ingredient-03",
+          "name": "肉",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-127-ingredient-04",
+          "name": "小麦",
+          "style": "金色",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-128",
+      "name": "鲜风龙虾锅",
+      "category": "炖菜",
+      "difficulty": "宴客",
+      "cookware": "煮锅",
+      "stamina": 120,
+      "effect": "钓鱼之力 二阶 × 40秒",
+      "recipe_type": "常规",
+      "recipe_source": "常规菜谱",
+      "required_ingredients": [
+        {
+          "id": "recipe-128-ingredient-01",
+          "name": "龙虾",
+          "style": "紫色",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-128-ingredient-02",
+          "name": "淡水鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-128-ingredient-03",
+          "name": "贝类",
+          "style": "",
+          "icon": "coastal_life.png"
+        },
+        {
+          "id": "recipe-128-ingredient-04",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-129",
+      "name": "云朵小饼干",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "烤箱",
+      "stamina": 70,
+      "effect": "快乐传递 二阶",
+      "recipe_type": "秘方",
+      "recipe_source": "绵朵莉友邻事件获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-129-ingredient-01",
+          "name": "小麦",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-129-ingredient-02",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-130",
+      "name": "冬虫夏草煲",
+      "category": "炖菜",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "秘方",
+      "recipe_source": "多杰朗友邻事件获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-130-ingredient-01",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-130-ingredient-02",
+          "name": "竹笋",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-130-ingredient-03",
+          "name": "蔬菜",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-131",
+      "name": "卡拉红汁炖肉",
+      "category": "炖菜",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 90,
+      "effect": "快速翻土 二阶 × 70秒",
+      "recipe_type": "秘方",
+      "recipe_source": "哈佩诺友邻事件获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-131-ingredient-01",
+          "name": "荤菜",
+          "style": "紫色",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-131-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-132",
+      "name": "原香醇麦蛋糕",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "烤箱",
+      "stamina": 90,
+      "effect": "",
+      "recipe_type": "秘方",
+      "recipe_source": "未注明",
+      "required_ingredients": [
+        {
+          "id": "recipe-132-ingredient-01",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-132-ingredient-02",
+          "name": "小麦",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-132-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-132-ingredient-04",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-133",
+      "name": "地三鲜",
+      "category": "炒菜",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "秘方",
+      "recipe_source": "鹤玉友邻事件获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-133-ingredient-01",
+          "name": "土豆",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-133-ingredient-02",
+          "name": "茄子",
+          "style": "紫色",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-133-ingredient-03",
+          "name": "辣椒",
+          "style": "",
+          "icon": "vegetables.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-134",
+      "name": "姜饼曲奇",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "烤箱",
+      "stamina": 50,
+      "effect": "",
+      "recipe_type": "秘方",
+      "recipe_source": "未注明",
+      "required_ingredients": [
+        {
+          "id": "recipe-134-ingredient-01",
+          "name": "蛋",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-134-ingredient-02",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-134-ingredient-03",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-135",
+      "name": "年有余庆羹",
+      "category": "汤羹",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 60,
+      "effect": "",
+      "recipe_type": "秘方",
+      "recipe_source": "未注明",
+      "required_ingredients": [
+        {
+          "id": "recipe-135-ingredient-01",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-135-ingredient-02",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-136",
+      "name": "庆祝时刻蛋糕",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "烤箱",
+      "stamina": 50,
+      "effect": "",
+      "recipe_type": "秘方",
+      "recipe_source": "完成友邻事件",
+      "required_ingredients": [
+        {
+          "id": "recipe-136-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-136-ingredient-02",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-137",
+      "name": "斑斓桃包",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "快速翻土 一阶 × 40秒",
+      "recipe_type": "秘方",
+      "recipe_source": "友邻特别玩法获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-137-ingredient-01",
+          "name": "小麦",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-137-ingredient-02",
+          "name": "绿色水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-138",
+      "name": "新春汤圆",
+      "category": "主食",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 50,
+      "effect": "",
+      "recipe_type": "秘方",
+      "recipe_source": "未注明",
+      "required_ingredients": [
+        {
+          "id": "recipe-138-ingredient-01",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-138-ingredient-02",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-139",
+      "name": "新春饺子",
+      "category": "主食",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 60,
+      "effect": "",
+      "recipe_type": "秘方",
+      "recipe_source": "未注明",
+      "required_ingredients": [
+        {
+          "id": "recipe-139-ingredient-01",
+          "name": "谷物",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-139-ingredient-02",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-140",
+      "name": "橙香桃包",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "秘方",
+      "recipe_source": "友邻特别玩法获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-140-ingredient-01",
+          "name": "小麦",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-140-ingredient-02",
+          "name": "黄色水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-141",
+      "name": "潮汐优格",
+      "category": "饮品",
+      "difficulty": "秘制",
+      "cookware": "榨汁机",
+      "stamina": 90,
+      "effect": "快速翻土 二阶 × 70秒",
+      "recipe_type": "秘方",
+      "recipe_source": "完成友邻事件",
+      "required_ingredients": [
+        {
+          "id": "recipe-141-ingredient-01",
+          "name": "水果",
+          "style": "紫色",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-141-ingredient-02",
+          "name": "贝类",
+          "style": "",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-142",
+      "name": "独角仙米面包",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "大力敲伐 一阶 × 6次",
+      "recipe_type": "秘方",
+      "recipe_source": "伊佐奇友邻事件获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-142-ingredient-01",
+          "name": "稻米",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-142-ingredient-02",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-143",
+      "name": "琉璃水果派",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "烤箱",
+      "stamina": 80,
+      "effect": "大力敲伐 一阶 × 6次",
+      "recipe_type": "秘方",
+      "recipe_source": "完成友邻事件",
+      "required_ingredients": [
+        {
+          "id": "recipe-143-ingredient-01",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-143-ingredient-02",
+          "name": "水果",
+          "style": "紫色",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-143-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-144",
+      "name": "甜饼果茶",
+      "category": "饮品",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 35,
+      "effect": "",
+      "recipe_type": "秘方",
+      "recipe_source": "未注明",
+      "required_ingredients": [
+        {
+          "id": "recipe-144-ingredient-01",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-144-ingredient-02",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-145",
+      "name": "百果甜甜圈",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "烤箱",
+      "stamina": 80,
+      "effect": "快乐传递 二阶",
+      "recipe_type": "秘方",
+      "recipe_source": "缇卡友邻事件获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-145-ingredient-01",
+          "name": "小麦",
+          "style": "",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-145-ingredient-02",
+          "name": "水果",
+          "style": "紫色",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-146",
+      "name": "竹香苹果冰",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 60,
+      "effect": "大力敲伐 一阶 × 6次",
+      "recipe_type": "秘方",
+      "recipe_source": "云果友邻事件获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-146-ingredient-01",
+          "name": "竹笋",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-146-ingredient-02",
+          "name": "水果",
+          "style": "紫色",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-147",
+      "name": "红穗绛桃包",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "烤箱",
+      "stamina": 80,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "秘方",
+      "recipe_source": "蛮蛮友邻事件获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-147-ingredient-01",
+          "name": "小麦",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-147-ingredient-02",
+          "name": "红色水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-148",
+      "name": "羊羊得意糕",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 50,
+      "effect": "",
+      "recipe_type": "秘方",
+      "recipe_source": "未注明",
+      "required_ingredients": [
+        {
+          "id": "recipe-148-ingredient-01",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-148-ingredient-02",
+          "name": "稻米",
+          "style": "",
+          "icon": "grains.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-149",
+      "name": "蓝莓桃包",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 80,
+      "effect": "大力播洒 一阶 × 4次",
+      "recipe_type": "秘方",
+      "recipe_source": "友邻特别玩法获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-149-ingredient-01",
+          "name": "小麦",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-149-ingredient-02",
+          "name": "蓝色水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-150",
+      "name": "轰炸大菇肉",
+      "category": "炸物",
+      "difficulty": "秘制",
+      "cookware": "煮锅",
+      "stamina": 90,
+      "effect": "大力敲伐 二阶 × 9次",
+      "recipe_type": "秘方",
+      "recipe_source": "热贝尔友邻事件获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-150-ingredient-01",
+          "name": "蘑菇",
+          "style": "",
+          "icon": "vegetables.png"
+        },
+        {
+          "id": "recipe-150-ingredient-02",
+          "name": "海鲜",
+          "style": "紫色",
+          "icon": "coastal_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-151",
+      "name": "阳光菠菠蛋糕",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "烤箱",
+      "stamina": 90,
+      "effect": "",
+      "recipe_type": "秘方",
+      "recipe_source": "未注明",
+      "required_ingredients": [
+        {
+          "id": "recipe-151-ingredient-01",
+          "name": "菠萝",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-151-ingredient-02",
+          "name": "小麦",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-151-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-151-ingredient-04",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-152",
+      "name": "露营方便烤鱼",
+      "category": "烧烤",
+      "difficulty": "秘制",
+      "cookware": "烤箱",
+      "stamina": 90,
+      "effect": "钓鱼之力 二阶 × 40秒",
+      "recipe_type": "秘方",
+      "recipe_source": "萨飞里友邻事件获得",
+      "required_ingredients": [
+        {
+          "id": "recipe-152-ingredient-01",
+          "name": "鱼",
+          "style": "紫色",
+          "icon": "aquatic_life.png"
+        },
+        {
+          "id": "recipe-152-ingredient-02",
+          "name": "鱼",
+          "style": "",
+          "icon": "aquatic_life.png"
+        }
+      ]
+    },
+    {
+      "id": "recipe-153",
+      "name": "鲜莓慕雪蛋糕",
+      "category": "甜点",
+      "difficulty": "秘制",
+      "cookware": "烤箱",
+      "stamina": 90,
+      "effect": "",
+      "recipe_type": "秘方",
+      "recipe_source": "未注明",
+      "required_ingredients": [
+        {
+          "id": "recipe-153-ingredient-01",
+          "name": "草莓",
+          "style": "",
+          "icon": "fruits.png"
+        },
+        {
+          "id": "recipe-153-ingredient-02",
+          "name": "小麦",
+          "style": "紫色",
+          "icon": "grains.png"
+        },
+        {
+          "id": "recipe-153-ingredient-03",
+          "name": "奶",
+          "style": "",
+          "icon": "other.png"
+        },
+        {
+          "id": "recipe-153-ingredient-04",
+          "name": "水果",
+          "style": "",
+          "icon": "fruits.png"
+        }
+      ]
+    }
+  ],
+  "non_fixed_recipe_count": 11,
+  "non_fixed_dishes": [
+    {
+      "id": "special-dish-001",
+      "name": "奇迹盛宴丰年饭",
+      "type": "奇迹盛宴",
+      "category": "主食",
+      "cookware": "",
+      "stamina": 180,
+      "effect": "",
+      "sell_price": 200,
+      "notes": "使用对应类型食材烹饪时概率产出；无独立固定配方。",
+      "required_ingredients": []
+    },
+    {
+      "id": "special-dish-002",
+      "name": "奇迹盛宴大烤串",
+      "type": "奇迹盛宴",
+      "category": "烧烤",
+      "cookware": "",
+      "stamina": 180,
+      "effect": "",
+      "sell_price": 200,
+      "notes": "使用对应类型食材烹饪时概率产出；无独立固定配方。",
+      "required_ingredients": []
+    },
+    {
+      "id": "special-dish-003",
+      "name": "奇迹盛宴大锅炖",
+      "type": "奇迹盛宴",
+      "category": "炖菜",
+      "cookware": "",
+      "stamina": 180,
+      "effect": "",
+      "sell_price": 200,
+      "notes": "使用对应类型食材烹饪时概率产出；无独立固定配方。",
+      "required_ingredients": []
+    },
+    {
+      "id": "special-dish-004",
+      "name": "奇迹盛宴极火炒",
+      "type": "奇迹盛宴",
+      "category": "炒菜",
+      "cookware": "",
+      "stamina": 180,
+      "effect": "",
+      "sell_price": 200,
+      "notes": "使用对应类型食材烹饪时概率产出；无独立固定配方。",
+      "required_ingredients": []
+    },
+    {
+      "id": "special-dish-005",
+      "name": "奇迹盛宴炸串碗",
+      "type": "奇迹盛宴",
+      "category": "炸物",
+      "cookware": "",
+      "stamina": 180,
+      "effect": "",
+      "sell_price": 200,
+      "notes": "使用对应类型食材烹饪时概率产出；无独立固定配方。",
+      "required_ingredients": []
+    },
+    {
+      "id": "special-dish-006",
+      "name": "奇迹盛宴瓦罐汤",
+      "type": "奇迹盛宴",
+      "category": "汤羹",
+      "cookware": "",
+      "stamina": 180,
+      "effect": "",
+      "sell_price": 200,
+      "notes": "使用对应类型食材烹饪时概率产出；无独立固定配方。",
+      "required_ingredients": []
+    },
+    {
+      "id": "special-dish-007",
+      "name": "奇迹盛宴甜点塔",
+      "type": "奇迹盛宴",
+      "category": "甜点",
+      "cookware": "",
+      "stamina": 180,
+      "effect": "",
+      "sell_price": 200,
+      "notes": "使用对应类型食材烹饪时概率产出；无独立固定配方。",
+      "required_ingredients": []
+    },
+    {
+      "id": "special-dish-008",
+      "name": "奇迹盛宴畅饮桶",
+      "type": "奇迹盛宴",
+      "category": "饮品",
+      "cookware": "",
+      "stamina": 180,
+      "effect": "",
+      "sell_price": 200,
+      "notes": "使用对应类型食材烹饪时概率产出；无独立固定配方。",
+      "required_ingredients": []
+    },
+    {
+      "id": "special-dish-009",
+      "name": "神秘的果汁",
+      "type": "神秘菜肴",
+      "category": "神秘菜肴",
+      "cookware": "榨汁机",
+      "stamina": 10,
+      "effect": "神秘的味道 × 180秒",
+      "sell_price": 10,
+      "notes": "烹饪失败或使用无固定搭配的食材组合时产出；无固定配方。",
+      "required_ingredients": []
+    },
+    {
+      "id": "special-dish-010",
+      "name": "神秘的烘焙",
+      "type": "神秘菜肴",
+      "category": "神秘菜肴",
+      "cookware": "烤箱",
+      "stamina": 10,
+      "effect": "神秘的味道 × 180秒",
+      "sell_price": 10,
+      "notes": "烹饪失败或使用无固定搭配的食材组合时产出；无固定配方。",
+      "required_ingredients": []
+    },
+    {
+      "id": "special-dish-011",
+      "name": "神秘的菜",
+      "type": "神秘菜肴",
+      "category": "神秘菜肴",
+      "cookware": "煮锅",
+      "stamina": 10,
+      "effect": "神秘的味道 × 180秒",
+      "sell_price": 10,
+      "notes": "烹饪失败或使用无固定搭配的食材组合时产出；无固定配方。",
+      "required_ingredients": []
+    }
+  ]
+}

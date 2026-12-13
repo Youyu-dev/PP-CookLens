@@ -1,0 +1,31 @@
+{
+  "referenceWidth": 1920,
+  "referenceHeight": 1080,
+  "gameWindowTitle": "星布谷地",
+
+  "gateRoi":   { "x": 790,  "y": 338, "w": 140, "h": 42 },
+  "titleRoi":  { "x": 745,  "y": 268, "w": 215, "h": 52 },
+  "cookingAbilityRoi": { "x": 1545, "y": 30, "w": 160, "h": 45 },
+  "dishExplorationTitleRoi": { "x": 200, "y": 60, "w": 250, "h": 55 },
+  "statusRoi": { "x": 1660, "y": 978, "w": 150, "h": 48 },
+  "overlayAnchor": { "x": 1040, "y": 150, "w": 0, "h": 0 },
+
+  "gateTemplate": "templates/gate.png",
+  "statusTemplates": {
+    "EXPLORE": "templates/status_explore.png",
+    "COOK": "templates/status_cook.png",
+    "INSUFFICIENT": "templates/status_insufficient.png"
+  },
+
+  "gateThreshold": 0.75,
+  "statusThreshold": 0.80,
+  "statusMargin": 0.05,
+
+  "recipeCatalog": "recipes.json",
+  "ocrModel": "models/rec.onnx",
+  "ocrDictionary": "models/ppocrv6_tiny_dict.txt",
+
+  "sampleIntervalMs": 333,
+  "confirmFrames": 2,
+  "hideFrames": 5
+}

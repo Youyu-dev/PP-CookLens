@@ -1,0 +1,30 @@
+[application]
+name = "CookLens"
+sub_package = "cook-lens"
+out_dir = "dist"
+asset_dir = "assets"
+
+[web.app]
+
+# HTML title tag content
+title = "CookLens 菜谱助手"
+
+# include `assets` in web platform
+[web.resource]
+
+# Additional CSS style files
+style = []
+
+# Additional JavaScript files
+script = []
+
+[bundle]
+identifier = "com.planet.cooklens.desktop"
+publisher = "CookLens"
+icon = ["assets/brand/favicon.ico"]
+
+[web.resource.dev]
+
+# Javascript code file
+# serve: [dev-server] only
+script = []

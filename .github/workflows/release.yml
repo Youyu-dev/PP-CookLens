@@ -1,0 +1,128 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    environment: production
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install cargo-binstall
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-binstall
+          fallback: none
+
+      - name: Install Dioxus CLI
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          cargo binstall dioxus-cli --version 0.7.10 --no-confirm --disable-strategies compile
+          if ($LASTEXITCODE -ne 0) { throw "Dioxus CLI installation failed" }
+          dx --version
+          if ($LASTEXITCODE -ne 0) { throw "Dioxus CLI verification failed" }
+
+      - name: Build Windows x64 MSI and NSIS installers
+        shell: pwsh
+        env:
+          COOKLENS_GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $metadataJson = cargo metadata --format-version 1 --no-deps
+          if ($LASTEXITCODE -ne 0) { throw "Cargo metadata failed" }
+          $metadata = $metadataJson | ConvertFrom-Json
+          $package = $metadata.packages | Where-Object { $_.name -eq 'cook-lens' } | Select-Object -First 1
+          $version = $package.version
+          $tagVersion = $env:GITHUB_REF_NAME -replace '^[vV]', ''
+
+          if ([string]::IsNullOrWhiteSpace($version) -or $tagVersion -ne $version) {
+            throw "Release tag $env:GITHUB_REF_NAME must match workspace version $version"
+          }
+          if ($version -match '-') { throw "Only stable semantic versions can be published" }
+
+          dx bundle --platform desktop --release --locked --package cook-lens --package-types msi --package-types nsis
+          if ($LASTEXITCODE -ne 0) { throw "Dioxus bundle failed" }
+
+          $dist = Join-Path $PWD 'crates\cooklens-desktop\dist'
+          $assetsDir = Join-Path $PWD 'release-assets'
+          New-Item -ItemType Directory -Path $assetsDir -Force | Out-Null
+
+          $assetNames = @(
+            "CookLens_${version}_x64.msi",
+            "CookLens_${version}_x64-setup.exe"
+          )
+          foreach ($name in $assetNames) {
+            $source = Join-Path $dist $name
+            if (-not (Test-Path $source -PathType Leaf)) {
+              throw "Missing release asset: $source"
+            }
+            Copy-Item -LiteralPath $source -Destination (Join-Path $assetsDir $name) -Force
+          }
+
+      - name: Create SHA-256 manifest
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $assetsDir = Join-Path $PWD 'release-assets'
+          $assets = @(Get-ChildItem -LiteralPath $assetsDir -File | Sort-Object Name)
+          if ($assets.Count -ne 2) { throw "Expected exactly one MSI and one NSIS installer" }
+
+          $version = $env:GITHUB_REF_NAME -replace '^[vV]', ''
+          $expectedNames = @(
+            "CookLens_${version}_x64.msi",
+            "CookLens_${version}_x64-setup.exe"
+          )
+          if (@($assets.Name | Where-Object { $_ -notin $expectedNames }).Count -ne 0) {
+            throw "Release assets do not match the updater filename contract"
+          }
+
+          $manifestLines = foreach ($asset in $assets) {
+            $hash = (Get-FileHash -LiteralPath $asset.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$hash  $($asset.Name)"
+          }
+          [IO.File]::WriteAllLines(
+            (Join-Path $assetsDir 'SHA256SUMS.txt'),
+            $manifestLines,
+            [Text.UTF8Encoding]::new($false)
+          )
+
+      - name: Publish GitHub release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $assets = @(Get-ChildItem -LiteralPath (Join-Path $PWD 'release-assets') -File | Sort-Object Name | ForEach-Object FullName)
+          if ($assets.Count -ne 3) { throw "Expected exactly three GitHub release assets (MSI, NSIS, SHA256SUMS.txt)" }
+
+          $tag = $env:GITHUB_REF_NAME
+          $repository = $env:GITHUB_REPOSITORY
+          if ([string]::IsNullOrWhiteSpace($repository)) { throw 'GITHUB_REPOSITORY is not set' }
+          $title = "CookLens $tag"
+          $notes = "CookLens $tag unsigned Windows x64 MSI/NSIS installers. SHA-256 values are in SHA256SUMS.txt."
+
+          # Make reruns safe: create the Release only when it does not already exist.
+          & gh release view $tag --repo $repository *> $null
+          if ($LASTEXITCODE -ne 0) {
+            & gh release create $tag --repo $repository --title $title --notes $notes --verify-tag
+            if ($LASTEXITCODE -ne 0) { throw "GitHub release creation failed" }
+          }
+          else {
+            Write-Host "GitHub Release $tag already exists; refreshing its assets."
+          }
+
+          # --clobber replaces same-named assets and makes a rerun recoverable.
+          & gh release upload $tag @assets --repo $repository --clobber
+          if ($LASTEXITCODE -ne 0) { throw "GitHub release asset upload failed" }

@@ -1,0 +1,41 @@
+[package]
+name = "cook-lens"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+build = "build.rs"
+
+[features]
+# Enable only when the local screenshot fixtures are available.
+screenshot-fixtures = []
+
+[[bin]]
+name = "CookLens"
+path = "src/main.rs"
+
+[dependencies]
+cooklens-core = { path = "../cooklens-core" }
+cooklens-ui = { path = "../.." }
+dioxus = { version = "=0.7.10", features = ["desktop"] }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+semver.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tempfile = "3"
+tokio.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+image = { version = "0.25", default-features = false, features = ["png"] }
+ort = { version = "=2.0.0-rc.8", default-features = false, features = ["copy-dylibs", "download-binaries", "half"] }
+ort-sys = "=2.0.0-rc.8"
+winreg = "0.55"
+windows-sys = { version = "=0.61.2", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_System_Threading",
+    "Win32_System_Registry",
+    "Win32_UI_HiDpi",
+    "Win32_UI_WindowsAndMessaging",
+] }

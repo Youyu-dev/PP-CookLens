@@ -1,0 +1,36 @@
+[package]
+name = "cooklens-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+autobins = false
+
+[lib]
+path = "crates/cooklens-ui/src/lib.rs"
+
+[dependencies]
+cooklens-core = { path = "crates/cooklens-core" }
+dioxus = { version = "=0.7.10", features = ["desktop"] }
+tokio.workspace = true
+
+[workspace]
+members = [
+    ".",
+    "crates/cooklens-core",
+    "crates/cooklens-desktop",
+]
+default-members = ["crates/cooklens-desktop"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+
+[workspace.dependencies]
+indexmap = { version = "2", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+semver = "1"
+sha2 = "0.10"
+tokio = { version = "1.48", features = ["macros", "rt", "time"] }
